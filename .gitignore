@@ -16,3 +16,14 @@ bundle.zip
 pw-deploy-tail.sh
 pw-bootstrap.sh
 pw-bundle.zip
+node_modules
+dist
+build
+.vercel
+.opencode
+deploy-tail.sh
+bootstrap.sh
+bundle.zip
+pw-deploy-tail.sh
+pw-bootstrap.sh
+pw-bundle.zip
