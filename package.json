@@ -1,7 +1,10 @@
 {
-  "name": "template",
+  "name": "clinica-veterinaria-vieira-lopes",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
